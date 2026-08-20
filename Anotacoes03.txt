@@ -1,0 +1,4 @@
+
+Histórico: Aprendeu a consultar todas as versões salvas usando git log.   
+
+Nuvem (GitHub): Viu como conectar o projeto local ao GitHub via git remote add origin e enviar as atualizações com git push.

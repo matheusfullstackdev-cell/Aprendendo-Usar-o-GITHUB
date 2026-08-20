@@ -1,0 +1,1 @@
+O Ciclo dos 3 Passos (Commit): Entendeu que, para salvar o histórico de alterações no código/arquivo, executa-se em ordem:git add . (para preparar todos os arquivos alterados)git commit -m "mensagem" (para salvar uma versão com explicação)git status (para verificar se está tudo certo e salvo)
